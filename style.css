@@ -174,3 +174,58 @@ section {
     background: #8B5CF6;
     color: white;
 }
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading p {
+    color: #A78BFA;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+/* CATEGORIES*/
+
+.categories {
+    background-color: #10101C;
+}
+
+.category-cobtainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category-btn {
+    padding: 11px 24px;
+    border: 1px solid #343448;
+    background: #191927;
+    color: #A1A1AA;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.category-btn:hover,
+.category-btn:active {
+    background: #8B5CF6;
+    color: white;
+    border-color: #8B5CF6
+}
+
+
+
+
+
+
+
