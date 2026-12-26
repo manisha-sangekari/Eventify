@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify | Discover Events</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+
+    <header class="navbar">
+        <div class="logo">
+            Eventify<span>.</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#categories">Categories</a>
+            <a href="#bookings">My Bookings</a>
+        </nav>
+
+        <button class="login-btn">Login</button>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="explore">
+        <div class="hero-content">
+            <p class="hero-tag">YOUR NEXT EXPERIENCE STARTS HERE</p>
+
+            <h1>
+                Discover Events.<br>
+                Create Memories.
+            </h1>
+
+            <p class="hero-description">
+                Explore exciting events, connect with people
+                and experience something unforgettable.
+            </p>
+
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search for events..." />
+
+                <button id="search-btn">Search</button>
+            </div>
+
+            <button class="explore-btn">Explore Events</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories" id="categories">
+
+        <div class="section-heading">
+            <p>EXPLORE BY INTEREST</p>
+            <h2>Browse Categories</h2>
+        </div>
+
+        <div class="category-container">
+            <button class="category-btn active" data-category="All">
+                All Events
+            </button>
+
+            <button class="category-btn" data-category="Music">
+                Music
+            </button>
+
+            <button class="category-btn" data-category="Technology">
+                Technology
+            </button>
+
+            <button class="category-btn" data-category="Sports">
+                Sports
+            </button>
+
+            <button class="category-btn" data-category="Workshops">
+                Workshops
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Events -->
+
+    <section class="events-section">
+
+        <div class="section-heading">
+            <p>DON'T MISS OUT</p>
+            <h2>Upcoming Events</h2>
+        </div>
+
+        <div class="events-container" id="events-container">
+
+            <!-- Event cards will be generated using JavaScript -->
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            
+            <div class="footer-logo">
+                Eventify<span>.</span>
+            </div>
+
+            <p>
+                Discover experiences. Make memories.
+            </p>
+
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 Eventify. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
