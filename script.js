@@ -227,13 +227,67 @@ categoryButtons.forEach(button=> {
 });
 
 
+/* MODAL ELEMENTS */
 
+const eventModal=document.getElementById('event-modal');
 
+const closeModal=document.getElementById('close-modal');
 
+const modalImage=document.getElementById('modal-image');
+const modalCategory=document.getElementById('modal-category');
+const modalName=document.getElementById('modal-name');
+const modalData=document.getElementById('modal-data');
+const modalLocation=document.getElementById('modal-location');
+const modalPrice=document.getElementById('modal-price');
 
+/* OPEN MODAL FUNCTIONALITY */
 
+function openModal(eventId) {
+    const selectedEvents=events.find(event=>event.id===Number(eventId));
 
+    if(!selectedEvents) return;
 
+    modalImage.src=selectedEvents.image;
+    modalImage.alt=selectedEvents.name;
+
+    modalCategory.textContent=selectedEvents.category;
+    modalName.textContent=selectedEvents.name;
+    modalData.textContent=selectedEvents.data;
+    modalLocation.textContent=selectedEvents.location;
+    modalPrice.textContent='₹' + selectedEvents.price;
+
+    eventModal.classList.add('active');
+}
+
+eventsContainer.addEventListener('click', function(event) {
+    if(event.target.classList.contains('view-details')) {
+        const eventId=event.target.dataset.id;
+
+        openModal(eventId);
+    }
+});
+
+/* CLOSE THE MODAL */
+
+closeModal.addEventListener('click', function() {
+    eventModal.classList.remove('active');
+});
+
+/* CLICK OUTSIDE MODAL */
+
+eventModal.addEventListener('click', function(event) {
+    if(event.target==eventModal) {
+        eventModal.classList.remove('active');
+    }
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener('keydown', function(event) {
+    if(event.key==='Escape') {
+        eventModal.classList.remove('active');
+    }
+});
 
 
 
